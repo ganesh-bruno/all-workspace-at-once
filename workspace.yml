@@ -1,0 +1,12 @@
+opencollection: 1.0.0
+info:
+  name: "workspace-1"
+  type: workspace
+
+collections:
+  - name: "echo-bruno"
+    path: "collections/echo-bruno"
+
+specs:
+
+docs: ''
